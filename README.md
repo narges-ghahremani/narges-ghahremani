@@ -6,7 +6,7 @@
 
 *Exploring biological complexity through machine learning and computational methods.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:183D32,50:287A5A,100:8BAF96&height=170&section=header&text=AI%20meets%20Biology&fontSize=35&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="AI meets Biology"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:123B30,50:246B52,100:829B89&height=260&section=header&text=AI%20meets%20Biology&fontSize=42&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="AI meets Biology"/>
 
 </div>
 
